@@ -1,32 +1,30 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"
-     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-     xmlns:atom="http://www.w3.org/2005/Atom">
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>Winston and Saffron</title>
     <link>https://github.com/jerkbones/winston-and-saffron</link>
-    <atom:link href="https://cdn.jsdelivr.net/gh/jerkbones/winston-and-saffron@main/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://cdn.jsdelivr.net/gh/jerkbones/winston-and-saffron@main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Winston (a grumpy blue gorilla) and Saffron (a fairy librarian) co-host a show about the things their executive producer Luke is into: deep-dives on MCDM's survival-horror dungeon crawler Crows: Fortune or Death, and Mostly Correct, a weekly quiz show built from the week's news, grammar lessons, and Luke's life. Episodes are hosted on the Internet Archive; this feed is the show's own.</description>
     <language>en-us</language>
     <itunes:author>Winston and Saffron</itunes:author>
     <itunes:type>episodic</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Leisure">
-      <itunes:category text="Games"/>
+      <itunes:category text="Games" />
     </itunes:category>
-    <itunes:image href="https://archive.org/download/winston-saffron-the-handover/cover.jpg"/>
+    <itunes:image href="https://archive.org/download/winston-saffron-the-handover/cover.jpg" />
     <image>
       <url>https://archive.org/download/winston-saffron-the-handover/cover.jpg</url>
       <title>Winston and Saffron</title>
       <link>https://github.com/jerkbones/winston-and-saffron</link>
     </image>
 
-    <item>
+    <item><title>Mostly Correct — December 6, 2026</title><description>Mostly Correct — December 6, 2026. Doug-451 hosts his final week in the host chair, and for the first time the show has THREE contestants: Winston, defending champion Saffron, and Annabelle, making her debut one day after she was invented (Meg suggested her name). Luke executive-produces the weekly quiz built entirely from the week just ended (Monday November 30 to Sunday December 6, 2026). Round one draws five questions from stories that actually ran in this week's Saffron Wire — Senator Chuck Schumer telling the New York Times he will not seek re-election in 2028, the Reko Diq mine attack in Pakistan (23 workers taken hostage, 19 freed by security forces), SQLite's last human-written release item, Linux 5.10 and 5.15 reaching end of life, and a "which one really ran" Onion closer ("Tattoo Removal Tech Unaware She's Been Lasering Pete Davidson's Nipple For Past 20 Minutes" really ran). Round two draws five questions from this week's daily grammar lessons 50–55 — aloud vs. allowed, weather vs. whether, maybe vs. may be, brake vs. break, and good vs. well, with every homophone pinned out loud by spelling, the retired principal (P-A-L) vs. principle rivalry respectfully noted from its empty chair, and Luke's cumulative score at 170 out of 189. Round three draws five affectionate questions from Luke's life this week — the Wordle streak reaching 75 with Wordle 1,996 solved in three in hard mode, the new Flipper Friends Winter Sports Deluxe high score of 125,481,920 at rank #37, the Hythe weekend in Vail (Luke paid $199 for the December 4 night, Zeta covered December 5), son James turning 19 with a Freddy's birthday dinner and chocolate cake with vanilla ice cream, and the Week 6 Monday-to-Saturday step total of 37,179 against a 48,517 target. A six-question lightning round mixes all three sources (Amazon's $258.78 close, the Bedsure heated shawl for Meg, the Four Sails of Crows Session 5, who suggested Annabelle's name, the town of The Hythe, and Luke's cumulative grammar score). Annabelle's debut also brings one brief ratification from her friend, who agrees that everyone is doing a wonderful job. Final scores: Saffron 8, Winston 6, Annabelle 5. Saffron wins Doug's final show as host; her traditional appeal of the final score was heard and denied, with a stamp. The prize, as ever, is Winston's voice on her voicemail. Next week Annabelle takes the host chair and Doug moves to the contestant side. Music: "Happy Happy Game Show" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/ Audience sounds: Applause — "Clapping hurray", Wikimedia Commons, Public domain. Laughter — "approx-800-laughter-and-clapter-1" by lonemonk, Wikimedia Commons, licensed under Creative Commons: By Attribution 3.0. Entrance sounds: Samariter Church bell, Wikimedia Commons, licensed under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0). Mozart Requiem, Dies Irae recording, Wikimedia Commons, public domain.</description><pubDate>Sun, 06 Dec 2026 16:30:00 +0000</pubDate><guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-12-06-mostly-correct/mostly-correct-2026-12-06.mp3</guid><enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-12-06-mostly-correct/mostly-correct-2026-12-06.mp3" length="55256333" type="audio/mpeg" /><itunes:duration>38:22</itunes:duration><itunes:episodeType>full</itunes:episodeType></item><item>
       <title>Mostly Correct — November 29, 2026</title>
       <description>Mostly Correct — November 29, 2026. Doug-451 hosts his second show, Winston and Saffron are the two contestants, and Luke executive-produces the weekly quiz built entirely from the week just ended (Monday November 23 to Sunday November 29, 2026). Round one draws five questions from stories that actually ran in this week's Saffron Wire — the United Fidelity bank closure in Evansville, Indiana ($5.9 billion in assets, the biggest U.S. bank failure since 2024), the Denver man who trapped Waymo robotaxis at least thirty times with traffic cones and eggs, Nvidia reinstating Jensen Huang as chief executive eleven days after he resigned, $13.1 billion of online Black Friday spending, and a "which one really ran" Onion closer ("Hasbro Reveals Every Furby Contains Small Amount Of Edible Dark Meat" really ran). Round two draws five questions from this week's daily grammar lessons — discreet vs. discrete, council vs. counsel, elicit vs. illicit, already vs. all ready, and altogether vs. all together, with every homophone pinned out loud by spelling, the retired principal (P-A-L) vs. principle rivalry respectfully noted, and Luke's perfect 18-for-18 week. Round three draws five affectionate questions from Luke's life this week — the Wordle streak reaching 68 with PEONY solved in four, Crows Session 3's 107 XP each for killing Gore-Rilla and recovering the Room 6 treasure, Maggie calling the Thanksgiving hollandaise restaurant quality and having seconds, keeping Amazon ahead of the Nvidia paper swap by $245.66 on the Friday closes, and the finished library of 143 Crows tokens. A six-question lightning round mixes all three sources (SpaceX's Starmind satellite approval, the memento spelling trap, the postponed 100th Macy's Thanksgiving Day Parade finally running on Saturday, Luke's Week 5 Monday-to-Friday step total of 20,574, the CrowdStrike–Zscaler deal at $43.9 billion in stock, and the family calendar's resolutely generic "D&amp;D" entry for Session 4). Final scores: Saffron 10, Winston 9. Saffron wins Doug's second show as host; her traditional appeal of the final score was heard and denied, with a stamp. The prize, as ever, is Winston's voice on her voicemail. Music: "Happy Happy Game Show" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/ Audience sounds: Applause — "Clapping hurray", Wikimedia Commons, Public domain. Laughter — "approx-800-laughter-and-clapter-1" by lonemonk, Wikimedia Commons, licensed under Creative Commons: By Attribution 3.0.</description>
       <pubDate>Sun, 29 Nov 2026 16:30:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-29-mostly-correct/mostly-correct-2026-11-29.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-29-mostly-correct/mostly-correct-2026-11-29.mp3" length="45888269" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-29-mostly-correct/mostly-correct-2026-11-29.mp3" length="45888269" type="audio/mpeg" />
       <itunes:duration>31:52</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -36,7 +34,7 @@
       <description>Winston and Saffron close the run with death and its edges in Playtest 3 of Crows: Fortune or Death — how damage becomes wounds that fill backpack slots until a crow dies, how rest and tending wounds push back, the Crypt's Honor the Fallen boons, and the replacement-crow rules that bring a new crow to the village. Doug's Cozy Corner suggests Ryuutama. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Thu, 26 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-26-when-a-crow-falls/when-a-crow-falls.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-26-when-a-crow-falls/when-a-crow-falls.mp3" length="15665504" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-26-when-a-crow-falls/when-a-crow-falls.mp3" length="15665504" type="audio/mpeg" />
       <itunes:duration>10:53</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -46,7 +44,7 @@
       <description>Winston and Saffron dig into the loot economy in Playtest 3 of Crows: Fortune or Death — the Minor and Major Treasure tables in The Ref booklet, how recovered treasure becomes XP divided among the players and builds TXP and levels, and what a haul does to a village's Prosperity and selling prices when the crows come home. Doug's Cozy Corner suggests Golden Sky Stories. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Wed, 25 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-25-treasure/treasure.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-25-treasure/treasure.mp3" length="15204704" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-25-treasure/treasure.mp3" length="15204704" type="audio/mpeg" />
       <itunes:duration>10:33</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -56,7 +54,7 @@
       <description>Winston and Saffron dig into encounter design in Playtest 3 of Crows: Fortune or Death — two encounter checks per travel day plus one during rest, the one die ten check against the encounter number and why a high number raises the danger, pace from Slow to Fast, and dungeon escalation from three to four to five in the Blood Library. Doug's Cozy Corner suggests Wanderhome. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Tue, 24 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-24-encounters/encounters.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-24-encounters/encounters.mp3" length="14321974" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-24-encounters/encounters.mp3" length="14321974" type="audio/mpeg" />
       <itunes:duration>9:57</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -66,7 +64,7 @@
       <description>Winston and Saffron go deeper into the village layer in Playtest 3 of Crows: Fortune or Death — Prosperity and its rise and decay, institutions and their stewards, the twenty-day cycle of crafting, healing and restocking, and the NPC connections waiting in Caw Caw. Doug's Cozy Corner suggests Pumpkin Spice. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Mon, 23 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-23-the-village-deeper/the-village-deeper.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-23-the-village-deeper/the-village-deeper.mp3" length="17728132" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-23-the-village-deeper/the-village-deeper.mp3" length="17728132" type="audio/mpeg" />
       <itunes:duration>12:19</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -76,7 +74,7 @@
       <description>Mostly Correct — November 22, 2026. Doug-451 hosts for the first time, Winston and Saffron are the two contestants, and Luke executive-produces the weekly quiz built entirely from the week just ended (Monday November 16 to Sunday November 22, 2026). Round one draws five questions from stories that actually ran in this week's Saffron Wire — Anthropic's record IPO priced at $83 a share under the ticker ANT, Russia's biggest attack of the year on Ukraine (at least 110 missiles and some 400 drones), the International Court of Justice finding Myanmar responsible for genocide against the Rohingya (an estimated 10,000 killed), Colorado's second flood-aid request of $28.5 million for 271 homes, and a "which one really ran" Onion closer ("Iran Claims Credit For Hack That Turned Cattle Into Apex Predators" really ran). Round two draws five questions from this week's daily grammar lessons — conscience vs. conscious, ensure vs. insure vs. assure, e.g. (Example Given) vs. i.e. (In Essence) with Luke's disputed trail-runners item argued again on air, emigrate (E for Exit) vs. immigrate (I for In), and peak vs. peek vs. pique (all pinned out loud by spelling) — with the retired principal (P-A-L) vs. principle rivalry given a victory lap. Round three draws five affectionate questions from Luke's life this week — the Wordle streak reaching 60, Saturday's 11,217-step rescue walk from the new North Pinery Trailhead (Mon–Sat 37,473, 1,473 ahead of pace), Crows Session 3 resuming Monday November 23 in the Private Quarters eastern crevice (Otis in, Tommy out), keeping Amazon ahead of the Nvidia paper swap by $1,250.35 on the November 20 closes, and the new G7 sensor 9222 changed at work. A six-question lightning round mixes all three sources (GTA 6's $3.79 billion first day, a lot vs. allot, the 10% credit-card cap vow, the new 0.964 pedometer trim, COP32 in Addis Ababa, and Pumpkin Spice from Doug's Cozy Corner). Final scores: Saffron 10, Winston 9. Saffron wins Doug's hosting debut; her traditional appeal of the final score was heard and denied, with a stamp. The prize, as ever, is Winston's voice on her voicemail. Music: "Happy Happy Game Show" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/ Audience sounds: Applause — "Clapping hurray", Wikimedia Commons, Public domain. Laughter — "approx-800-laughter-and-clapter-1" by lonemonk, Wikimedia Commons, licensed under Creative Commons: By Attribution 3.0.</description>
       <pubDate>Sun, 22 Nov 2026 16:30:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-22-mostly-correct/mostly-correct-2026-11-22.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-22-mostly-correct/mostly-correct-2026-11-22.mp3" length="44430413" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-22-mostly-correct/mostly-correct-2026-11-22.mp3" length="44430413" type="audio/mpeg" />
       <itunes:duration>30:51</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -85,7 +83,7 @@
       <description>Winston and Saffron trace where crows come from in Playtest 3 of Crows: Fortune or Death — the ordered two dice roll across thirty-six backgrounds, the characteristic, Stamina, trait, expertises and gear each past life grants, how Effort turns expertise into a better result, and how a crow grows past first level. Doug's Cozy Corner suggests Chuubo's Marvelous Wish-Granting Engine. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Sun, 22 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-22-where-crows-come-from/where-crows-come-from.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-22-where-crows-come-from/where-crows-come-from.mp3" length="16691803" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-22-where-crows-come-from/where-crows-come-from.mp3" length="16691803" type="audio/mpeg" />
       <itunes:duration>11:35</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -95,7 +93,7 @@
       <description>Winston and Saffron explore magic items in Playtest 3 of Crows: Fortune or Death — the reworked wearable slots sharing one pool of three, the chaos that follows wearing a fourth, identifying items that vibrate with power, and traits rebuilt around what a crow wears. Doug's Cozy Corner suggests Good Society. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Sat, 21 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-21-wondrous-things/wondrous-things.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-21-wondrous-things/wondrous-things.mp3" length="15938222" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-21-wondrous-things/wondrous-things.mp3" length="15938222" type="audio/mpeg" />
       <itunes:duration>11:04</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -105,7 +103,7 @@
       <description>Winston and Saffron dig into inventory in Playtest 3 of Crows: Fortune or Death — two hand slots, four belt slots and ten numbered backpack slots, Usage Dice, drawing from the pack in combat, armor and wounds competing for the same space, and belt-slot potions. Doug's Cozy Corner suggests Ryuutama. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Fri, 20 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-20-the-pack/the-pack.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-20-the-pack/the-pack.mp3" length="14546418" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-20-the-pack/the-pack.mp3" length="14546418" type="audio/mpeg" />
       <itunes:duration>10:06</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -115,7 +113,7 @@
       <description>Winston and Saffron dig into combat in Playtest 3 of Crows: Fortune or Death — the brand-new Who Goes First initiative method with its single group roll and fast and slow turns, the common maneuvers and actions, and why Counter is melee-only. Doug's Cozy Corner suggests Golden Sky Stories. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Thu, 19 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-19-who-goes-first/who-goes-first.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-19-who-goes-first/who-goes-first.mp3" length="15448583" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-19-who-goes-first/who-goes-first.mp3" length="15448583" type="audio/mpeg" />
       <itunes:duration>10:44</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -125,7 +123,7 @@
       <description>Winston and Saffron dig into crafting in Playtest 3 of Crows: Fortune or Death — Complexity as the Mind needed to craft an item, Effort and expertises in crafting, crafting points and goals, harvesting monster parts, and why a village's craft capacity is survival infrastructure. Doug's Cozy Corner suggests Wanderhome. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Wed, 18 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-18-making-things/making-things.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-18-making-things/making-things.mp3" length="16054833" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-18-making-things/making-things.mp3" length="16054833" type="audio/mpeg" />
       <itunes:duration>11:09</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -135,7 +133,7 @@
       <description>Winston and Saffron recap Luke's second Crows session: three crows enter the Blood Library, face the Blood Rats, meet Namlin the Collector, and end the night barricaded in the Private Quarters crevice with treasure spilled around them. Doug's Cozy Corner suggests Pumpkin Spice. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Tue, 17 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-17-session-two-the-library-opens/session-two-the-library-opens.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-17-session-two-the-library-opens/session-two-the-library-opens.mp3" length="15059254" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-17-session-two-the-library-opens/session-two-the-library-opens.mp3" length="15059254" type="audio/mpeg" />
       <itunes:duration>10:27</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -145,7 +143,7 @@
       <description>Mostly Correct — November 15, 2026. Winston hosts for the last time, Saffron and Doug-451 are the two contestants, and Luke executive-produces the weekly quiz built entirely from the week just ended (Monday November 9 to Sunday November 15, 2026). Round one draws five questions from stories that actually ran in this week's Saffron Wire — Italy's $887 million fine on Meta over Android users' data, Zelenskiy's account of the U.S. floating Ukraine ceding the Donbas for NATO membership, the U.S. aviation shutdown blamed on a single L3Harris-installed router, Yemen government forces withdrawing near the Bab el-Mandeb Strait, and a "which one really ran" Onion closer ("Trump Calls On American Gladiators To Finish Iran War" really ran). Round two draws five questions from this week's daily grammar lessons — farther vs. further, capital vs. capitol (pinned out loud, C-A-P-I-T-O-L with the O like the dome), cite/site/sight (pinned by spelling), imply vs. infer, and desert vs. dessert (two S's, because you always want seconds) — with the principal (P-A-L, the main one) vs. principle rivalry returning in the Lightning Round, where Saffron finally nails "principal ingredient." Round three draws five affectionate questions from Luke's life this week — the Wordle streak reaching 53, jury duty excused (juror 321, jurors 1 through 375 excused), keeping his roughly 60 Amazon shares over a Nvidia swap (the hypothetical goose remains hypothetical), Crows Session 2 tonight at the Blood Library door with the new Kenku FM / Discord music setup, and steps 6,697 ahead of pace by Saturday night. A six-question lightning round mixes all three sources (between/among, the halted D.C. golf course redevelopment, the Hythe December 4 night, principal P-A-L, America's lost measles-elimination status, and Doug's beloved Safety Interlocks). Final scores: Saffron 11, Doug 9. Saffron wins in Doug's debut; her traditional appeal of the final score was heard and denied (the dome hat was entered into the record as architecture, changing nothing). The prize, as ever, is Winston's voice on her voicemail. Doug hosts from next week, with Winston and Saffron as contestants. Music: "Happy Happy Game Show" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/ Audience sounds: Applause — "Clapping hurray", Wikimedia Commons, Public domain. Laughter — "approx-800-laughter-and-clapter-1" by lonemonk, Wikimedia Commons, licensed under Creative Commons: By Attribution 3.0.</description>
       <pubDate>Sun, 15 Nov 2026 16:30:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-15-mostly-correct/mostly-correct-2026-11-15.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-15-mostly-correct/mostly-correct-2026-11-15.mp3" length="44985101" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-15-mostly-correct/mostly-correct-2026-11-15.mp3" length="44985101" type="audio/mpeg" />
       <itunes:duration>31:14</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -155,7 +153,7 @@
       <description>Winston and Saffron close Crows deep-dive Run 2 at the Blood Library door in MCDM's Crows: Fortune or Death (Public Playtest 3) — a Session 2 preview for Sunday, November 15, 2026: where the party of five first-level crows stands, Yaxel's two Cruelty effects, what the Library holds, and the anticipation of the first real dungeon turns. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Thu, 12 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-12-the-door/the-door.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-12-the-door/the-door.mp3" length="16538830" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-12-the-door/the-door.mp3" length="16538830" type="audio/mpeg" />
       <itunes:duration>11:29</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -165,7 +163,7 @@
       <description>Winston and Saffron descend into Godswound in MCDM's Crows: Fortune or Death (Public Playtest 3) — the tenth- to twelfth-level endgame dungeon built on the Eternal Lie of a forgotten sixth god, where sin accrues every dungeon turn and is paid out in demons, the divine has no power, resting cleanses nothing, and four blasphemies worth twelve thousand gold each reward crows for betraying one another. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Wed, 11 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-11-godswound/godswound.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-11-godswound/godswound.mp3" length="16378960" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-11-godswound/godswound.mp3" length="16378960" type="audio/mpeg" />
       <itunes:duration>11:22</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -175,7 +173,7 @@
       <description>Winston and Saffron sit in the Referee's chair in MCDM's Crows: Fortune or Death (Public Playtest 3) — the Ref as impartial judge rather than adversary, the Ref booklet's encounter and treasure tables as prompts rather than handcuffs, running advice from far fewer tests to telegraphed danger and dice played where they fall, and pacing the village-travel-dungeon loop in three-session arcs, as Susann advised and Luke's own Session 1 proved. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Tue, 10 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-10-the-referees-chair/the-referees-chair.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-10-the-referees-chair/the-referees-chair.mp3" length="15619737" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-10-the-referees-chair/the-referees-chair.mp3" length="15619737" type="audio/mpeg" />
       <itunes:duration>10:51</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -185,7 +183,7 @@
       <description>Winston and Saffron look past first level in MCDM's Crows: Fortune or Death (Public Playtest 3) — how XP earned from treasure becomes TXP and levels, how Effort and characteristics scale, how backgrounds and expertises grow, and what the packet's 4th-, 7th- and 10th-level pregens reveal about a veteran crow. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Mon, 09 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-09-past-first-level/past-first-level.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-09-past-first-level/past-first-level.mp3" length="15717540" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-09-past-first-level/past-first-level.mp3" length="15717540" type="audio/mpeg" />
       <itunes:duration>10:55</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -195,7 +193,7 @@
       <description>Mostly Correct — November 8, 2026. Winston hosts, Saffron contests, and Luke executive-produces the weekly quiz built entirely from the week just ended (Monday November 2 to Sunday November 8, 2026). Round one draws five questions from stories that actually ran in this week's Saffron Wire — Democrats taking both chambers of Congress, Stephen Miller's promotion to chief of staff, Jessica Killin's first-time Democratic win in Colorado Springs, the October jobs report (165,000 against a 65,000 forecast), and a "which one really ran" Onion closer (the Pope and Bob Dylan silently playing Mario Kart really ran). Round two draws five questions from this week's daily grammar lessons — advice/advise, breath/breathe, quiet/quite/quit, stationary/stationery (pinned out loud, A-R-Y standing still, E-R-Y envelope), and the long-running principal (P-A-L, the main one) versus principle (P-L-E, the rule) rivalry, which claimed Saffron exactly where it claims Luke. Round three draws five affectionate questions from Luke's life this week — Meg's birthday party and the one red velvet slice in two photos ("first one only one"), the SceneDisplay Roll20 script (!scene, v1.0.1, confirmed working in the live Crows game), the Blood Library interior art finalised as-is on November 6, two new Flipper Friends high scores (DARIUS #16), and the Wordle streak reaching 47. A five-question lightning round mixes all three sources (Jennifer Bacon, complement-with-an-E, Crows Session 2 on November 15, everyday/every day, and Proposition 132). Saffron's final score: twelve out of twenty under Winston's dubious scoring (fourteen correct raw, minus the Mario Kart silence tax and the parade float fee; her appeal was heard and denied). The prize, as ever, is Winston's voice on her voicemail. Music: "Happy Happy Game Show" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/ Audience sounds: Applause — "Clapping hurray", Wikimedia Commons, Public domain. Laughter — "approx-800-laughter-and-clapter-1" by lonemonk, Wikimedia Commons, licensed under Creative Commons: By Attribution 3.0.</description>
       <pubDate>Sun, 08 Nov 2026 16:30:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-08-mostly-correct/mostly-correct-2026-11-08.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-08-mostly-correct/mostly-correct-2026-11-08.mp3" length="43600397" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-08-mostly-correct/mostly-correct-2026-11-08.mp3" length="43600397" type="audio/mpeg" />
       <itunes:duration>30:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -205,7 +203,7 @@
       <description>Winston and Saffron deep-dive the Hall of Angels in MCDM's Crows: Fortune or Death (Public Playtest 3) — Zaziel the Cunning's white temple of trickery in the Rusted Mountains, maintained by angels who demand yield mind, flesh, or life, where light itself is the danger and every beautiful treasure is a test of cleverness over greed. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Sun, 08 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-08-hall-of-angels/hall-of-angels.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-08-hall-of-angels/hall-of-angels.mp3" length="15936341" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-08-hall-of-angels/hall-of-angels.mp3" length="15936341" type="audio/mpeg" />
       <itunes:duration>11:04</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -215,7 +213,7 @@
       <description>Winston and Saffron deep-dive the Doom Miasma and Cruelty in MCDM's Crows: Fortune or Death (Public Playtest 3) — how the resist roll after a rest in the Miasma works, how Cruelty spirals, the paired effects on the Miasma table from Despondent to permanently cruel, and Yaxel's two effects from Session 1 as the lived example at the Blood Library door. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Sat, 07 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-07-the-miasma-and-cruelty/the-miasma-and-cruelty.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-07-the-miasma-and-cruelty/the-miasma-and-cruelty.mp3" length="16023486" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-07-the-miasma-and-cruelty/the-miasma-and-cruelty.mp3" length="16023486" type="audio/mpeg" />
       <itunes:duration>11:08</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -225,7 +223,7 @@
       <description>Winston and Saffron open the Playtest 3 bestiary in MCDM's Crows: Fortune or Death — six monster families from blood creatures to angels, demons, plants, undead and one-of-a-kind uniques, the letter system and encounter tables that scale from swarming A creatures to single apex horrors, and the likes and hates a clever crow can use to bait, distract or escape instead of fighting. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Fri, 06 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-06-monsters-of-playtest-3/monsters-of-playtest-3.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-06-monsters-of-playtest-3/monsters-of-playtest-3.mp3" length="18568230" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-06-monsters-of-playtest-3/monsters-of-playtest-3.mp3" length="18568230" type="audio/mpeg" />
       <itunes:duration>12:54</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -235,7 +233,7 @@
       <description>Winston and Saffron deep-dive spellcasting in MCDM's Crows: Fortune or Death (Public Playtest 3) — how a casting test works, chaos rolls that grow more likely and more severe with spell rank, the backlash table from donkey head and polka accordion to frog and portal to Hell, and what it all means for Vang, the Conjurer at Luke's table, still waiting for his first dungeon casting at the Blood Library door. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Thu, 05 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-05-magic-and-chaos/magic-and-chaos.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-05-magic-and-chaos/magic-and-chaos.mp3" length="16817817" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-05-magic-and-chaos/magic-and-chaos.mp3" length="16817817" type="audio/mpeg" />
       <itunes:duration>11:41</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -245,7 +243,7 @@
       <description>Winston and Saffron deep-dive the Verdant Creche in MCDM's Crows: Fortune or Death (Public Playtest 3) — Amaryll's abandoned plant sanctuary under a glass dome, spores that follow a party home, a caretaker the garden regrows, and Mulch, the experiment in the cabbage patch that asks what a second chance really costs. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Wed, 04 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-04-the-verdant-creche/the-verdant-creche.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-04-the-verdant-creche/the-verdant-creche.mp3" length="17701801" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-04-the-verdant-creche/the-verdant-creche.mp3" length="17701801" type="audio/mpeg" />
       <itunes:duration>12:17</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -255,7 +253,7 @@
       <description>Winston and Saffron open Crows deep-dive Run 2 with an affectionate after-action on Luke's first session — character creation in Caw Caw, the mesa-top village of goats and festivals, two days' travel past the bypassed Ruined Tower, Yaxel's two Cruelty effects, and a party standing at the Blood Library door. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Tue, 03 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-03-session-one-caw-caw/session-one-caw-caw.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-03-session-one-caw-caw/session-one-caw-caw.mp3" length="15982108" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-03-session-one-caw-caw/session-one-caw-caw.mp3" length="15982108" type="audio/mpeg" />
       <itunes:duration>11:05</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -265,7 +263,7 @@
       <description>Mostly Correct — November 1, 2026. Winston hosts, Saffron contests, and Luke executive-produces the first regular weekly edition of the quiz built entirely from the week just ended (Monday October 26 to Sunday November 1, 2026). Round one draws five questions from stories that actually ran in this week's Saffron Wire — the midterm-record fifty-two million early votes, the Spain train crash report, the Yerevan Pathway biodiversity deal, the one hundred thirteen port dockworkers strike, and a "which one really ran" Onion closer (the king-sized mattresses were real). Round two draws five questions from this week's daily grammar lessons — to/too/two, accept/except, I versus me, fewer/less with the maintenance spelling trap, and the long-running principal versus principle rivalry. Round three draws five affectionate questions from Luke's life this week — Winston's one-week review (he stays, bright grass-green, meaner until November 7), the Sunday steps goal locked at three thousand four hundred thirty-nine, Friday's recycling-Walmart-walk-Crows-prep order, tonight's single Blood Library round on Roll20, and Meg's November third birthday bathroom gift. A five-question lightning round mixes all three sources. Saffron's final score: eleven out of twenty under Winston's dubious scoring (thirteen correct raw, minus the waistcoat incident and the serenity tax; her appeal was heard and denied). The prize, as ever, is Winston's voice on her voicemail. Music: "Happy Happy Game Show" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/ Audience sounds: Applause — "Clapping hurray", Wikimedia Commons, Public domain. Laughter — "approx-800-laughter-and-clapter-1" by lonemonk, Wikimedia Commons, licensed under Creative Commons: By Attribution 3.0.</description>
       <pubDate>Sun, 01 Nov 2026 16:30:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-01-mostly-correct/mostly-correct-2026-11-01.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-01-mostly-correct/mostly-correct-2026-11-01.mp3" length="44235149" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-01-mostly-correct/mostly-correct-2026-11-01.mp3" length="44235149" type="audio/mpeg" />
       <itunes:duration>30:43</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -275,7 +273,7 @@
       <description>Winston and Saffron close the Crows mini-series with the Blood Library in MCDM's Crows: Fortune or Death (Public Playtest 3) — Craelin's flesh-covered library, the blood lake and its rising encounter number, the Prison Crystal, the packet's pregens at 4th, 7th and 10th level, and the game-day plan for Luke's first run tonight: character creation, village, travel, and one Blood Library round. Episode 5 of the Oct 28–Nov 1 Crows mini-series. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Sun, 01 Nov 2026 11:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-01-the-blood-library/the-blood-library.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-01-the-blood-library/the-blood-library.mp3" length="17058562" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-11-01-the-blood-library/the-blood-library.mp3" length="17058562" type="audio/mpeg" />
       <itunes:duration>11:50</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -285,7 +283,7 @@
       <description>Winston and Saffron deep-dive the dungeon turn and combat in MCDM's Crows: Fortune or Death (Public Playtest 3) — Who Goes First, melee-only Counter, chaos rolls scaling with spell rank, belt-slot potions, backpack inventory, armor and the three-slot wearable magic-item pool. Episode 4 of the Oct 28–Nov 1 Crows mini-series for Luke's first run. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Sat, 31 Oct 2026 10:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-10-31-inside-the-dungeon/inside-the-dungeon.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-10-31-inside-the-dungeon/inside-the-dungeon.mp3" length="16474255" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-10-31-inside-the-dungeon/inside-the-dungeon.mp3" length="16474255" type="audio/mpeg" />
       <itunes:duration>11:26</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -295,7 +293,7 @@
       <description>Winston and Saffron deep-dive the road in MCDM's Crows: Fortune or Death (Public Playtest 3) — the travel procedure, two encounter checks per travel day plus one during rest, travel pace, travel roles, and why a high encounter number now raises the chance of an encounter. Episode 3 of the Oct 28–Nov 1 Crows mini-series for Luke's first run. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Fri, 30 Oct 2026 10:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-10-30-the-road/the-road.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-10-30-the-road/the-road.mp3" length="17217177" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-10-30-the-road/the-road.mp3" length="17217177" type="audio/mpeg" />
       <itunes:duration>11:57</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -305,7 +303,7 @@
       <description>Winston and Saffron deep-dive the village phase in MCDM's Crows: Fortune or Death (Public Playtest 3) — the 20-day village cycle, Prosperity, institutions, crafting, healing, and why downtime is what makes the next delve survivable. Episode 2 of the Oct 28–Nov 1 Crows mini-series for Luke's first run. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Thu, 29 Oct 2026 10:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-10-29-the-village/the-village.mp3</guid>
-      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-10-29-the-village/the-village.mp3" length="16705595" type="audio/mpeg"/>
+      <enclosure url="https://github.com/jerkbones/winston-and-saffron/releases/download/ep-2026-10-29-the-village/the-village.mp3" length="16705595" type="audio/mpeg" />
       <itunes:duration>11:36</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -315,7 +313,7 @@
       <description>Winston and Saffron deep-dive character creation in MCDM's Crows: Fortune or Death (Public Playtest 3) — backgrounds, characteristics, binary expertises, the shared Effort pool (max 2 at 1st level), and Complexity for crafting. Episode 1 of the Oct 28–Nov 1 Crows mini-series for Luke's first run. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Wed, 28 Oct 2026 13:01:51 +0000</pubDate>
       <guid isPermaLink="true">https://archive.org/download/winston-saffron-making-a-crow/making-a-crow.mp3</guid>
-      <enclosure url="https://archive.org/download/winston-saffron-making-a-crow/making-a-crow.mp3" length="15875528" type="audio/mpeg"/>
+      <enclosure url="https://archive.org/download/winston-saffron-making-a-crow/making-a-crow.mp3" length="15875528" type="audio/mpeg" />
       <itunes:duration>11:01</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -325,7 +323,7 @@
       <description>Winston and Saffron give a full overview of MCDM's survival-horror dungeon crawler Crows: Fortune or Death — the fortune-or-death bargain, the village-travel-dungeon loop, Playtest Three rules, the dungeons, and played impressions from executive producer Luke ahead of his first run on November first. This is the bumpered edition, with the show's theme bumper. Music: "Feral Chase" by Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 3.0 https://creativecommons.org/licenses/by/3.0/</description>
       <pubDate>Tue, 27 Oct 2026 20:58:20 +0000</pubDate>
       <guid isPermaLink="true">https://archive.org/download/winston-saffron-crows-overview/crows-overview.mp3</guid>
-      <enclosure url="https://archive.org/download/winston-saffron-crows-overview/crows-overview.mp3" length="25298418" type="audio/mpeg"/>
+      <enclosure url="https://archive.org/download/winston-saffron-crows-overview/crows-overview.mp3" length="25298418" type="audio/mpeg" />
       <itunes:duration>17:34</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
@@ -335,7 +333,7 @@
       <description>The first episode. Winston — deep-voiced, gruff, and mildly put-upon — meets his co-host Saffron, and the two of them work out, live on air, how this show is going to go. Executive producer: Luke.</description>
       <pubDate>Tue, 27 Oct 2026 20:40:49 +0000</pubDate>
       <guid isPermaLink="true">https://archive.org/download/winston-saffron-the-handover/the-handover.mp3</guid>
-      <enclosure url="https://archive.org/download/winston-saffron-the-handover/the-handover.mp3" length="983845" type="audio/mpeg"/>
+      <enclosure url="https://archive.org/download/winston-saffron-the-handover/the-handover.mp3" length="983845" type="audio/mpeg" />
       <itunes:duration>2:02</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
